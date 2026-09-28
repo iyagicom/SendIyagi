@@ -1,93 +1,56 @@
-# SendIyagi(센드이야기) v1.4.2
+# SendIyagi
+
+**P2P file sharing with no server in the middle — send files and whole folders straight from PC to PC, and chat while you do. Windows and Linux.**
+
+[English](README.md) · [한국어](README_ko.md)
+
 ![SendIyagi](sendiyagi2.png)
 
-A **lightweight, fast P2P file transfer and chat app** for Windows.
+## Why SendIyagi?
 
-Send files or folders directly to another PC — no cloud, no account, no size limit.
+- **Straight from your PC to theirs.** Files travel directly between the two computers — no cloud upload, no size limit from a middleman, no account.
+- **Whole folders, structure intact.** Drop a folder in and the receiver gets the same tree.
+- **Finds your other PCs by itself.** Computers running SendIyagi on the same network show up automatically; click one and you're connected.
+- **Works across the internet too.** UPnP opens the router port for you, and your external IP is shown ready to copy.
+- **Big files that survive a bad connection.** The receiver retries on its own, and HTTP upload resumes where it stopped.
+- **Talk while you send.** Text and image chat with up to 20 people at once.
 
----
+## Features
 
-## ✨ Features
+### Transfer
+- Direct P2P transfer over TCP — no relay server
+- Drag & drop files and folders; folder trees kept as they are
+- Several receivers can download at the same time
+- Live transfer speed, automatic retry
 
-### File Transfer
-* **P2P direct transfer** — files go directly between PCs over TCP, no relay server
-* **Drag & drop** — drop files or folders into the list instantly
-* **Folder transfer** — entire folder trees transferred with structure preserved
-* **Multiple receivers** — multiple clients can download simultaneously
-* **Real-time speed** — live transfer speed shown during every transfer
-* **Auto-retry** — receiver automatically retries on connection failure
-
-### HTTP Transfer
-* **HTTP upload server** — receive files from any browser or HTTP client (chunked, resume-capable)
-* **HTTP uploader** — upload large files in chunks with resume support
-* **Upload key** — optional password to protect the HTTP receive server
+### Receive from anyone's browser
+- Built-in HTTP upload server — anyone can send you files from a web browser
+- Chunked, resumable uploads; optional upload key (password)
 
 ### Network
-* **LAN auto-discovery** — detects SendIyagi devices on the same network automatically
-* **One-click connect** — click a discovered device to auto-fill its IP
-* **UPnP port mapping** — opens router ports automatically for internet transfers
-* **External IP display** — view and copy your external IP directly in the app
+- LAN auto-discovery, one-click connect
+- UPnP port mapping for internet transfers, external IP display
 
 ### Chat
-* **Text & image chat** — exchange messages and images alongside file transfers
-* **Up to 20 participants** — supports up to 20 simultaneous connections
-* **Unread badge** — unread message count shown on the Chat tab
-* **Custom background** — right-click to change chat background color
+- Text and image chat, up to 20 participants
+- Korean / English UI, chosen automatically
 
-### General
-* **Korean / English UI** — UI language switches automatically based on OS locale
+![](sendiyagi3.png)
 
----
+## Download
 
-## 🚀 How to Use
+**[⬇ Latest release](https://github.com/iyagicom/SendIyagi/releases/latest)**
 
-### Sending (Server tab)
+| Your system | File to pick |
+|---|---|
+| Windows 10 / 11 | [Microsoft Store](https://apps.microsoft.com/search?query=SendIyagi) |
+| Ubuntu · Debian | `.deb` |
+| Any other Linux | `.AppImage` (run without installing) or `.zip` |
 
-1. Drag files/folders into the list, or click **Add Files** / **Add Folder**
-2. Check the port number (default: 4567)
-3. Click **Wait for Receiver** — transfer starts automatically when the peer connects
-4. Share your **Local IP** (same network) or **Ext IP** (internet) with the receiver
+```bash
+sudo apt install ./sendiyagi_*_amd64.deb     # Ubuntu / Debian
+```
 
-### Receiving (Client tab)
+## License
 
-1. Enter the sender's IP and port — or click a device in the LAN scan list
-2. Select a save folder, then click **Connect**
-3. Select files from the list, then click **Download**
-
-### HTTP Transfer
-
-- **Server tab** — set a save folder and optional upload key in the HTTP section. The HTTP server starts automatically on port+2.
-- **Client tab** — enter the server URL and key, drag files in, then click **Upload**.
-
-### Chat
-
-After connecting, switch to the **Chat** tab to send messages and images in real time.
-
----
-
-## ⬇ Download
-
-Download the latest installer from the [Releases](../../releases) page.
-
-* Windows 10 / 11 (64-bit)
-
----
-
-## 👤 Author
-
-IYAGI INC
-Email: [iyagicom@gmail.com](mailto:iyagicom@gmail.com)
-GitHub: https://github.com/iyagicom
-
----
-
-## 📜 License
-Copyright (c) 2026 IYAGI INC. All rights reserved.
-
-This software is provided as executable files only. Source code is not publicly available.
-
-Linux version:
-You may use, install, package, and redistribute this software freely for any purpose, including personal, commercial, educational, governmental, and organizational use.
-
-Windows version:
-Distributed through the Microsoft Store. Usage and licensing are managed through the MS Store.
+[License](LICENSE) · [Privacy policy](privacy-policy.md)
